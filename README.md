@@ -1,4 +1,5 @@
 
+[![CloudOps AI Agent CI](https://github.com/bilel11hamdi-max/cloudops-ai-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/bilel11hamdi-max/cloudops-ai-agent/actions/workflows/ci.yml)
 # ☁️ CloudOps AI Agent
 
 **An Intelligent Docker Troubleshooting Assistant powered by Local AI.**
